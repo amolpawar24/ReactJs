@@ -1,7 +1,5 @@
 import { Component } from "react"
 
-
-
 export let Navbar = () =>{
     return(
         <div className="Nav">

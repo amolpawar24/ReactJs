@@ -1,6 +1,4 @@
 import { Component } from "react";
-
-
 export class FirstClass extends Component{
     render(){
         return(
