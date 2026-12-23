@@ -1,3 +1,4 @@
+/* eslint-disable no-unused-vars */
 import Parent1 from "./components/Class Components/Parent1"
 import ParentComponent from "./components/Class Components/ParentComponents"
 
